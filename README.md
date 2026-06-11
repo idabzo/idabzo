@@ -1,27 +1,54 @@
-# Hi, I'm Ida 🐝 (she, her)
-You might have seen me around if you've ever attended a functional programming event, debated Haskell vs. Scala on the internet, or wondered who actually organizes all these conferences. Spoiler: sometimes, it’s me.
+# Hi, I'm Ida 👋
 
-For over a decade, I’ve been marketing tech, building communities, and making sure people show up to the right conference at the right time. My work sits at the intersection of developer advocacy, event organizing, and making complicated things sound interesting. If it involves open-source, functional programming, or tech marketing, chances are, I’ve had my hands in it.
+I work at the intersection of technology, communities, and public-interest initiatives.
 
-### 😻 What I Do
-* Marketing & Community Strategy – If your tech needs an audience, I’ll find them and make them care.
-* Conference & Event Organization – If you've been to [geecon](https://geecon.org/), [Confitura](https://confitura.pl), [Lambda Days](https://www.lambdadays.org), or [Scalar](https://www.scalar-conf.com), I was probably in the background, ensuring everything ran smoothly (or at least that the chaos was well-managed).
-* Open Source & Developer Relations – I help OSS projects get noticed, supported, and celebrated.
-* Security Curious – Learning my way into the security space, because breaking things (ethically!) is fun.
-### 💜 Notable Achievements (or "Things That Took a Lot of Coffee")
-* Scala Community – Co-organized Scalar, curated [Scala Times](https://scalatimes.com), and spent years advocating for the language—fluctuating between deep admiration and mild frustration, as all Scala users do.
-* [Haskell](https://www.haskell.org) & [Nix](https://nixos.org) Foundations – Helping <b>two of my favorite</b> niche but mighty communities grow and thrive.
-* [JetBrains](https://www.jetbrains.com/idea/), [SoftwareMill](https://softwaremill.com/open-source/), [VirtusLab](https://virtusity.com) – Worked across marketing, DevRel, and community engagement, making developer tools and FP languages more accessible.
+Over the past two decades, I have contributed to open-source ecosystems, nonprofit organizations, developer communities, and technology events. My work spans communications, stakeholder engagement, governance, ecosystem development, and community building.
 
-### 👟 Side Quests
-* Music Production – Because writing beats and writing Haskell both require creative problem-solving.
-* My Garmin Fenix – We have a complicated relationship. It helps me track my runs, and I help it gather dust on my desk when I totally meant to go for a jog but got distracted by a new issue of [Haskell Weekly](https://haskellweekly.news).
+I am particularly interested in how technical communities organize themselves, how institutions support critical digital infrastructure, and how governance influences the development and adoption of technology.
 
-### 🤝 Available for Business Cooperation
-I’m open to freelance projects, consulting, and collaboration opportunities. Let’s talk!
+## Current Areas of Interest
+* Open-source sustainability
+* Public-interest technology
+* Digital commons and internet infrastructure
+* AI governance and societal impact of AI
+* Technology communities and ecosystem development
+* Institutional design and governance
+* Functional Programming and developer tooling
 
-🎯 Reach out via [LinkedIn](https://www.linkedin.com/in/idabzo/)
+## Selected Experience
 
-📩 Or email me → beatleida[at]gmail.com
+### Open Source & Ecosystem Building
 
-My up to date resume [can be found here](https://drive.google.com/file/d/1nOGqAJeSE119vqqpBbxg9M-U5Ifkr7IK/view?usp=sharing)
+* Regional Representative for NGI Zero
+* Outreach Manager for the Nix@NGI project at the NixOS Foundation
+* Community Manager at the Haskell Foundation
+* Former Haskell.org Committee Member
+* Contributor to community-led institutions including Hackerspace Kraków
+
+### Communications & Content
+
+I write for technical audiences across:
+
+* Open source
+* Developer tools
+* Functional Programming
+* JVM technologies
+* AI and data infrastructure
+
+My work includes newsletters, technical articles, community communications, event content, ecosystem reporting, and stakeholder engagement.
+
+## Outside Work
+
+When I'm not working with technology communities, I'm:
+
+* reading about emerging technology governance
+* producing music
+* attending yet another conference
+* collecting conference badges (a surprisingly space-consuming hobby)
+
+## Get in Touch
+* [LinkedIn](https://www.linkedin.com/in/idabzo/)
+* Email: beatleida [at] gmail.com
+
+A current résumé is available [here](https://drive.google.com/file/d/1XjQK4OV196Mzt4Id9mUQGIAVpjVL5D4V/view?usp=share_link).
+
