@@ -50,5 +50,5 @@ When I'm not working with technology communities, I'm:
 * [LinkedIn](https://www.linkedin.com/in/idabzo/)
 * Email: beatleida [at] gmail.com
 
-A current résumé is available [here](https://drive.google.com/file/d/1XjQK4OV196Mzt4Id9mUQGIAVpjVL5D4V/view?usp=share_link).
+A current résumé is available [here]([https://drive.google.com/file/d/1XjQK4OV196Mzt4Id9mUQGIAVpjVL5D4V/view?usp=share_link](https://drive.google.com/file/d/1ZqYUOAEws8Vwc3sTwR4_kfloVF9sy3XW/view?usp=sharing)).
 
